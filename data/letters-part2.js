@@ -1,0 +1,426 @@
+// Berkshire Hathaway Shareholder Letters Metadata: 1997 - 2016
+window.BUFFETT_LETTERS_PART2 = [
+  {
+    year: 1997,
+    label: "1997",
+    author: "Warren E. Buffett",
+    era: "1997–2006 網路泡沫與重資產轉型",
+    brk: 34.9, sp500: 33.4, cpi: 2.3, fedRate: 5.5, usGdp: 4.4,
+    crisis: false,
+    title: "『漢堡測驗』投資心法與重押實體白銀",
+    macroTitle: "亞洲金融風暴爆發、美股資金回流大漲33.4%",
+    macro: "1997年7月泰銖崩盤引爆亞洲金融風暴，東南亞與韓國股市匯市重挫。但國際避險資金大舉湧入美國，推動美股連續第三年大漲逾20%（S&P 500 +33.4%），波克夏同樣大漲34.9%。",
+    highlights: [
+      "寫下廣為流傳的『漢堡測驗（Hamburger Quiz）』：如果你未來一生都打算買漢堡（長期淨買家），你應該希望漢堡降價（股市下跌）而非漲價！徹底扭轉散戶對股災的恐懼心理。",
+      "逆向買進1.11億盎司實體白銀與數十億美元美國零息長債，展現不拘泥於單一資產類別的靈活配置能力。",
+      "GEICO 併入後展現爆發式成長，收購 Dairy Queen（冰雪皇后）擴大消費品牌版圖。"
+    ],
+    keyDeals: "買進1.11億盎司白銀（約佔全球供給20%）；收購 Dairy Queen（冰雪皇后）",
+    quoteEn: "If you expect to be a net saver during the next five years, should you hope for a higher or lower stock market during that period? Many investors get this one wrong.",
+    quoteZh: "如果你預期未來五年仍是淨儲蓄者（淨買家），你應該希望股市上漲還是下跌？許多投資人都答錯了這題。",
+    tags: ["漢堡測驗", "熊市心態", "白銀投資", "資產配置"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/1997.html"
+  },
+  {
+    year: 1998,
+    label: "1998",
+    author: "Warren E. Buffett",
+    era: "1997–2006 網路泡沫與重資產轉型",
+    brk: 52.2, sp500: 28.6, cpi: 1.6, fedRate: 5.4, usGdp: 4.5,
+    crisis: true,
+    title: "220億美元併購通用再保（Gen Re）與 LTCM 危機",
+    macroTitle: "俄羅斯債務違約、LTCM 避險基金崩潰、科技股加速泡沫化",
+    macro: "1998年俄羅斯違約引爆諾貝爾獎得主領軍的長期資本管理公司（LTCM）千億美元槓桿崩潰，聯準會緊急協調華爾街紓困並三度降息，反而為網路科技泡沫火上加油，S&P 500全年大漲28.6%。",
+    highlights: [
+      "以價值220億美元的波克夏股票收購美國最大再保險公司『通用再保（General Re）』，使波克夏浮存金一舉躍升至228億美元，並收購私人飛機共享龍頭 Executive Jet（NetJets）。",
+      "事後坦承以股票併購通用再保存在隱患（稀釋了21.8%股權，且通用再保潛藏未提足準備金與衍生品黑洞），是極具教學意義的併購案例。",
+      "面對科技股狂飆與華爾街對『老派價值投資』的嘲諷，堅持不碰看不懂的高估值網路股。"
+    ],
+    keyDeals: "220億美元換股併購通用再保（General Re）；收購 Executive Jet（NetJets）",
+    quoteEn: "We don't get paid for activity, just for being right. As to how long we'll wait, we'll wait indefinitely.",
+    quoteZh: "我們不是靠頻繁交易賺錢，而是靠做出正確決策。至於我們願意等多久？我們願意無限期等下去。",
+    tags: ["通用再保", "保險浮存金", "LTCM危機", "耐心紀律"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/1998htm.html"
+  },
+  {
+    year: 1999,
+    label: "1999",
+    author: "Warren E. Buffett",
+    era: "1997–2006 網路泡沫與重資產轉型",
+    brk: -19.9, sp500: 21.0, cpi: 2.2, fedRate: 5.0, usGdp: 4.8,
+    crisis: false,
+    title: "巴菲特『過時論』巔峰與歷史最慘相對績效",
+    macroTitle: "網際網路泡沫登峰造極、Nasdaq 暴漲85.6%、歐元誕生",
+    macro: "1999年網際網路狂熱達到最高點，Nasdaq 單年暴漲85.6%，任何掛上 .com 的虧損公司都能輕鬆上市暴漲。媒體《巴倫週刊》刊出封面《華倫怎麼了？》質疑巴菲特已跟不上新經濟時代。波克夏當年大跌19.9%，落後 S&P 500 逾40個百分點。",
+    highlights: [
+      "在信件開頭毫不掩飾地坦承這是波克夏史上『相對績效最差的一年』，承擔全責，絕不將錯推給市場。",
+      "冷靜闡述為何不投資網路股：就像20世紀初的汽車業（2,000家車廠最終只剩3家）與航空業，改變世界的產業往往對投資人最殘酷，關鍵在於誰能擁有『長期持久的競爭優勢』。",
+      "收購中美能源（MidAmerican Energy）開啟公用事業與能源板塊，奠定日後波克夏能源（BHE）帝國基石，並首度提出『規模已是波克夏績效的錨』。"
+    ],
+    keyDeals: "20億美元收購中美能源（MidAmerican Energy，後更名為 Berkshire Hathaway Energy）",
+    quoteEn: "The key to investing is not assessing how much an industry is going to affect society, or how much it will grow, but rather determining the competitive advantage of any given company and, above all, the durability of that advantage.",
+    quoteZh: "投資的關鍵不在於評估一個產業將對社會產生多大影響或成長多快，而在於判斷特定企業的競爭優勢，以及這項優勢的持久性。",
+    tags: ["網路泡沫", "護城河持久性", "中美能源", "逆風堅守"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/1999htm.html"
+  },
+  {
+    year: 2000,
+    label: "2000",
+    author: "Warren E. Buffett",
+    era: "1997–2006 網路泡沫與重資產轉型",
+    brk: 26.6, sp500: -9.1, cpi: 3.4, fedRate: 6.2, usGdp: 4.1,
+    crisis: true,
+    title: "『灰姑娘舞會』與網際網路泡沫破滅",
+    macroTitle: "2000年3月 Dot-com 泡沫破滅、Nasdaq 暴跌39%、S&P 500 轉跌",
+    macro: "2000年3月納斯達克觸及5,048點高點後崩盤，無數網路新創灰飛煙滅。當市場終於醒悟獲利與估值的重要性時，被嘲笑一整年的波克夏股價逆勢大漲26.6%，狠甩 S&P 500（-9.1%）超過35個百分點。",
+    highlights: [
+      "用『灰姑娘舞會（Cinderella at the Ball）』生動描繪泡沫心理：每個投機者都知道午夜鐘聲響起時馬車會變回南瓜，但大家都自以為能在11點59分溜走——問題是『舞廳裡的時鐘根本沒有指針』。",
+      "引用伊索寓言『一鳥在手勝過二鳥在林（A bird in the hand is worth two in the bush）』，用最簡潔的語言解釋投資估值的三個核心變數：林中有幾隻鳥、何時能抓到、以及無風險利率。",
+      "在科技股崩盤之際，趁勢以合理價格收購8家優質實體企業（包含油漆巨頭 Benjamin Moore、地毯巨頭 Shaw Industries 等）。"
+    ],
+    keyDeals: "收購 Benjamin Moore、Shaw Industries、Justin Industries、CORT 等8家實體製造業",
+    quoteEn: "The line separating investment and speculation, which is never bright and clear, becomes blurred still further when most market participants have recently enjoyed triumphs.",
+    quoteZh: "投資與投機之間的界線本就不夠清晰，當多數市場參與者剛嚐到甜頭時，這條界線會變得更加模糊。",
+    tags: ["網路泡沫破滅", "一鳥在手", "估值本質", "實體併購"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/2000pdf.pdf"
+  },
+  {
+    year: 2001,
+    label: "2001",
+    author: "Warren E. Buffett",
+    era: "1997–2006 護城河與重資產轉型".replace("護城河與重資產轉型", "網路泡沫與重資產轉型"),
+    brk: 6.5, sp500: -11.9, cpi: 2.8, fedRate: 3.9, usGdp: 1.0,
+    crisis: true,
+    title: "911恐攻理賠教訓、承保紀律與『潮水退去才知誰裸泳』",
+    macroTitle: "911恐怖攻擊、安隆（Enron）會計醜聞、聯準會11度降息",
+    macro: "2001年美國遭逢911恐怖攻擊，重創航空與保險業；年底爆發安隆（Enron）破產案引爆華爾街財報信任危機。聯準會全年狂降息11次至1.75%，但 S&P 500仍跌11.9%，波克夏逆勢收漲6.5%。",
+    highlights: [
+      "公開坦承911事件讓波克夏承擔約22.7億美元保險理賠，並嚴厲自省未將『恐怖攻擊風險』納入保單定價，犯下『沒收保費卻承擔巨災風險』的大錯。",
+      "寫下流傳最廣的金融名言：『只有當潮水退去時，你才會發現誰一直在裸泳』。",
+      "批判90年代末期企業界盛行的『EBITDA』與美化財報文化（如安隆案），嘲諷『難道管理層以為牙仙子會幫你付資本支出嗎？』"
+    ],
+    keyDeals: "承擔911理賠並重塑核生化恐怖主義保險定價；收購 MiTek 與 XTRA",
+    quoteEn: "You only find out who is swimming naked when the tide goes out.",
+    quoteZh: "只有當潮水退去的時候，你才會發現誰一直在裸泳。",
+    tags: ["911事件", "裸泳名言", "保險定價", "財報誠信"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/2001pdf.pdf"
+  },
+  {
+    year: 2002,
+    label: "2002",
+    author: "Warren E. Buffett",
+    era: "1997–2006 網路泡沫與重資產轉型",
+    brk: -3.8, sp500: -22.1, cpi: 1.6, fedRate: 1.7, usGdp: 1.7,
+    crisis: true,
+    title: "衍生性金融商品是『大規模毀滅性金融武器』",
+    macroTitle: "世界通訊（WorldCom）破產、沙賓法案通過、美股連跌三年",
+    macro: "2002年美股經歷網路泡沫破滅後最慘烈的一年，S&P 500重挫22.1%，企業造假醜聞頻傳，美國國會緊急通過《沙賓法案（Sarbanes-Oxley）》強化公司治理。波克夏僅微跌3.8%，展現強大防禦力。",
+    highlights: [
+      "提前六年精準預言2008年金融海嘯的引爆點：將複雜且缺乏透明度的衍生性金融商品定性為『大規模毀滅性金融武器（Financial Weapons of Mass Destruction）』。",
+      "嚴厲抨擊公司治理失靈與橡皮圖章董事會，剖析為何 CEO 薪酬與績效嚴重脫鉤。",
+      "逆勢投入80億美元買進能源與電信業高收益垃圾債（如 Level 3、Williams Companies），在市場極度恐慌時收割豐厚回報。"
+    ],
+    keyDeals: "80億美元抄底高收益垃圾債；收購 Fruit of the Loom、Pampered Chef、Garan；清算通用再保衍生品部門",
+    quoteEn: "In our view, however, derivatives are financial weapons of mass destruction, carrying dangers that, while now latent, are potentially lethal.",
+    quoteZh: "在我們看來，衍生性金融商品是大規模毀滅性金融武器，其潛在風險雖暫時隱而不顯，卻可能致命。",
+    tags: ["衍生性商品", "公司治理", "危機債券", "2008預言"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/2002pdf.pdf"
+  },
+  {
+    year: 2003,
+    label: "2003",
+    author: "Warren E. Buffett",
+    era: "1997–2006 網路泡沫與重資產轉型",
+    brk: 15.8, sp500: 28.7, cpi: 2.3, fedRate: 1.1, usGdp: 2.8,
+    crisis: false,
+    title: "警覺美國貿易逆差、佈局外匯與『中國石油』大獲全勝",
+    macroTitle: "伊拉克戰爭爆發、聯準會利率降至1%、全球股市大反彈",
+    macro: "2003年美軍進軍伊拉克，聯準會將利率降至1%的45年低點刺激房市與經濟。S&P 500強彈28.7%，中國經濟高速崛起帶動大宗商品超級週期。",
+    highlights: [
+      "罕見涉足外匯市場，大舉做空美元（買進歐元、加幣、英鎊等120億美元外匯合約），警示美國龐大的貿易逆差正讓『富裕的美國村（Thriftville vs Squanderville）』不斷把資產賣給外國人。",
+      "首度大舉投資中國企業——以4.88億美元買進中國石油（PetroChina）1.3%股權（日後在2007年以40億美元賣出，暴賺逾7倍）。",
+      "收購全美最大組合屋製造商 Clayton Homes 與食品分銷巨頭 McLane，擴大實體經濟版圖。"
+    ],
+    keyDeals: "4.88億美元建倉中國石油（PetroChina）；收購 Clayton Homes、McLane；做空美元外匯部位",
+    quoteEn: "A country that is now aspiring to an 'Ownership Society' will not find happiness in—and I'll use hyperbole here for emphasis—a 'Sharecropper's Society.'",
+    quoteZh: "一個渴望成為『資產所有者社會』的國家，絕不會在不斷舉債、把資產拱手讓人的『佃農社會』中找到幸福。",
+    tags: ["貿易逆差", "外匯避險", "中國石油", "實體併購"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/2003ltr.pdf"
+  },
+  {
+    year: 2004,
+    label: "2004",
+    author: "Warren E. Buffett",
+    era: "1997–2006 網路泡沫與重資產轉型",
+    brk: 4.3, sp500: 10.9, cpi: 2.7, fedRate: 1.35, usGdp: 3.8,
+    crisis: false,
+    title: "現金堆積如山的煩惱與『寧願錯過，也不盲目出手』",
+    macroTitle: "聯準會啟動升息循環、美國房市泡沫加速吹大、Google 上市",
+    macro: "2004年美國經濟穩健成長3.8%，聯準會開始緩步升息，但寬鬆房貸與次貸證券化（MBS/CDO）正悄悄在美國房市埋下地雷。波克夏手握高達430億美元現金卻找不到便宜標的。",
+    highlights: [
+      "面對高達430億美元現金部位與外界催促花錢的壓力，堅守『等待好球才揮棒』的原則，絕不為了消化現金而降低收購標準。",
+      "強調投資人最該警惕的三件事：高昂的交易摩擦成本、根據消息面而非企業基本面決策、以及在市場狂熱時盲目跟風。",
+      "坦言自己過去太晚賣出部分高估持股（如1998年未減碼可口可樂與吉列）是『吮指頭（thumb-sucking）』的錯誤。"
+    ],
+    keyDeals: "現金部位升至430億美元；外匯部位擴大至214億美元；持續等待大型併購機會",
+    quoteEn: "If we have a strength, it is in recognizing when we are operating well within our circle of competence and when we are approaching the perimeter.",
+    quoteZh: "如果我們有什麼優勢，那就是能清楚辨認自己何時穩穩待在能力圈內，何時正逼近危險的邊界。",
+    tags: ["現金耐心", "能力圈", "投資摩擦成本"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/2004ltr.pdf"
+  },
+  {
+    year: 2005,
+    label: "2005",
+    author: "Warren E. Buffett",
+    era: "1997–2006 網路泡沫與重資產轉型",
+    brk: 0.8, sp500: 4.9, cpi: 3.4, fedRate: 3.2, usGdp: 3.5,
+    crisis: false,
+    title: "『幫手家族（Gotrocks Family）』寓言：揭穿華爾街高收費陷阱",
+    macroTitle: "卡崔娜颶風重創紐奧良、聯準會持續升息、美國房價見頂前夕",
+    macro: "2005年卡崔娜（Katrina）等多起超級颶風重創美國墨西哥灣，保險業蒙受史上最嚴重天災損失（波克夏理賠34億美元）。聯準會持續升息至4.25%，美國房地產狂潮來到最後高潮。",
+    highlights: [
+      "創作經典寓言《有錢人家族（The Gotrocks Family）》：說明華爾街『幫手們（Helpers：高收費基金經理、投行、顧問）』的頻繁交易與高額手續費，只會不斷吞噬全體投資人的總報酬。",
+      "寫下金句：『對投資人而言，報酬會隨著動作增多而減少（Returns decrease as motion increases）』。",
+      "波克夏能源（MidAmerican）斥資51億美元收購 PacifiCorp 電力公司，加速佈局高資本回報的受監管基礎設施。"
+    ],
+    keyDeals: "51億美元收購 PacifiCorp 公用電力；吉列併入寶僑（P&G）；卡崔娜颶風後再保費率大漲",
+    quoteEn: "Long ago, Sir Isaac Newton gave us three laws of motion, which were the work of genius. But Sir Isaac's talents didn't extend to investing: He lost a bundle in the South Sea Bubble... For investors as a whole, returns decrease as motion increases.",
+    quoteZh: "牛頓發現了三大運動定律，但他的天賦沒延伸到投資上。對全體投資人而言，報酬會隨著交易動作的增多而減少。",
+    tags: ["Gotrocks寓言", "手續費陷阱", "基礎設施", "巨災保險"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/2005ltr.pdf"
+  },
+  {
+    year: 2006,
+    label: "2006",
+    author: "Warren E. Buffett",
+    era: "1997–2006 網路泡沫與重資產轉型",
+    brk: 24.1, sp500: 15.8, cpi: 3.2, fedRate: 5.0, usGdp: 2.8,
+    crisis: false,
+    title: "世紀捐贈承諾、首次跨國併購 ISCAR 與尋找接班人",
+    macroTitle: "柏南克接任聯準會主席、利率升至5.25%、美國房市開始反轉",
+    macro: "2006年柏南克（Ben Bernanke）接替葛林斯潘出任聯準會主席，利率升至5.25%後暫停，美國房價在夏季觸頂反轉，次貸違約率開始悄然攀升。但美股依然一片歌舞昇平，S&P 500漲15.8%，波克夏大漲24.1%。",
+    highlights: [
+      "巴菲特宣布將85%的個人波克夏持股分批捐贈給比爾及梅琳達·蓋茨基金會與四大家族基金會，創下人類史上最大慈善捐贈紀錄。",
+      "斥資40億美元收購以色列精密刀具龍頭伊斯卡（ISCAR），這是波克夏史上第一筆海外大型全資併購，象徵視野正式邁向全球。",
+      "首度公開討論『接班人計畫』，明確提出未來波克夏投資長（CIO）必須具備『在從未發生過的重大風險來臨前預先識別並避開』的基因。"
+    ],
+    keyDeals: "40億美元收購以色列 ISCAR 80%股權；宣布世紀慈善捐贈計畫",
+    quoteEn: "We therefore need someone genetically programmed to recognize and avoid serious risks, including those never before encountered.",
+    quoteZh: "因此我們需要一位基因裡就內建『識別並避開重大風險——包含歷史上從未發生過的風險』能力的人。",
+    tags: ["世紀捐贈", "ISCAR", "接班計畫", "風險意識"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/2006ltr.pdf"
+  },
+  {
+    year: 2007,
+    label: "2007",
+    author: "Warren E. Buffett",
+    era: "2007–2016 金融海嘯與實業帝國",
+    brk: 28.7, sp500: 5.5, cpi: 2.8, fedRate: 5.0, usGdp: 2.0,
+    crisis: true,
+    title: "企業三分類（偉大、良好、恐怖）與次貸風暴前夜",
+    macroTitle: "次貸危機爆發、貝爾斯登基金倒閉、聯準會緊急轉向降息",
+    macro: "2007年美國次級房貸違約潮全面引爆，新世紀金融破產、法國巴黎銀行凍結基金、英國北岩銀行爆發擠兌。聯準會於9月開始降息救市，金融股崩跌，但波克夏憑藉雄厚現金與穩健體質大漲28.7%。",
+    highlights: [
+      "提出投資界最著名的企業分類法：『偉大企業（Great，如喜詩糖果，幾乎不需資本就能印鈔）』、『良好企業（Good，如 FlightSafety，需再投資但回報佳）』、『恐怖企業（Gruesome，如航空業，高速成長、吞噬巨額資本卻賺不到錢）』。",
+      "再度以『寬廣且持久的護城河（Wide, Sustainable Moat）』闡述波克夏的選股標準，強調『如果一條護城河每年都在變窄，那就是糟糕的生意』。",
+      "斥資45億美元收購普利茲克家族的 Marmon 工業集團，並開始收購美國鐵路龍頭 BNSF 股權，同時逢高出清中石油獲利35億美元。"
+    ],
+    keyDeals: "45億美元收購 Marmon Holdings；出清中石油獲利逾7倍；賣出長期歐式股指賣權（Index Puts）",
+    quoteEn: "A truly great business must have an enduring 'moat' that protects excellent returns on invested capital.",
+    quoteZh: "一家真正偉大的企業，必須擁有一道持久的『護城河』，來保護投入資本的高報酬率。",
+    tags: ["偉大良好恐怖", "護城河", "次貸危機", "Marmon"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/2007ltr.pdf"
+  },
+  {
+    year: 2008,
+    label: "2008",
+    author: "Warren E. Buffett",
+    era: "2007–2016 金融海嘯與實業帝國",
+    brk: -31.8, sp500: -37.0, cpi: 3.8, fedRate: 1.9, usGdp: 0.1,
+    crisis: true,
+    title: "百年金融海嘯：『買進美國』與華爾街最後貸款人",
+    macroTitle: "雷曼兄弟破產、AIG 國有化、全球金融海嘯、聯準會實施零利率與 QE1",
+    macro: "2008年爆發1929年大蕭條以來最嚴重的全球金融危機：雷曼兄弟破產、美林被併、華盛頓互惠倒閉，全球信貸市場瞬間凍結。S&P 500暴跌37.0%，波克夏亦下跌31.8%，為其歷史最大年度跌幅。",
+    highlights: [
+      "在2008年10月市場極度絕望之際，於《紐約時報》發表震撼全球的專欄《買進美國，我正在做（Buy American. I Am.）》，並以超優渥條件向高盛（50億美元）與奇異電氣（30億美元）注入10%年息特別股＋認股權證，成為華爾街最關鍵的私人流動性提供者。",
+      "在信中冷靜指出：『美國經濟的最佳日子仍在前方』，市場恐慌雖然令人痛苦，卻是長期投資人以跳樓價收購優質資產的千載良機。",
+      "坦承在油價高點買進康菲石油（ConocoPhillips）是當年最大的判斷失誤，絕不文過飾非。",
+      "提出經典名言：『價格是你付出的，價值是你得到的（Price is what you pay; value is what you get）』。"
+    ],
+    keyDeals: "危機注資高盛50億、奇異（GE）30億、箭牌/瑪氏65億、瑞士再保30億；投資比亞迪（BYD）2.3億美元",
+    quoteEn: "Price is what you pay; value is what you get. Whether we're talking about socks or stocks, I like buying quality merchandise when it is marked down.",
+    quoteZh: "價格是你付出的，價值是你得到的。無論是買襪子還是買股票，我都喜歡在優質商品打折時買進。",
+    tags: ["2008金融海嘯", "危機注資", "買進美國", "價格與價值"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/2008ltr.pdf"
+  },
+  {
+    year: 2009,
+    label: "2009",
+    author: "Warren E. Buffett",
+    era: "2007–2016 金融海嘯與實業帝國",
+    brk: 2.7, sp500: 26.5, cpi: -0.4, fedRate: 0.16, usGdp: -2.6,
+    crisis: true,
+    title: "340億美元全資併購 BNSF 鐵路：『全力押注美國未來』",
+    macroTitle: "2009年3月美股世紀見底、聯準會 QE1 全面印鈔、美國經濟衰退 -2.6%",
+    macro: "2009年3月9日 S&P 500 跌至666點低點後展開長達十餘年的超級多頭。美國全年呈現罕見通縮（CPI -0.4%）與失業率破10%，但在史無前例的零利率與 QE 支撐下，股市強彈26.5%。",
+    highlights: [
+      "斥資340億美元（總企業價值440億美元）全資收購北美鐵路巨頭 BNSF，巴菲特稱之為『對美國經濟未來的全力押注（All-in wager on the economic future of the United States）』。",
+      "闡述波克夏的商業模式轉型：隨著資本規模龐大，從輕資產股票投資轉向『高資本密集但受監管、擁有不可替代基礎設施護城河（鐵路與電力）』的實業帝國。",
+      "寫下危機投資鐵律：『當天下起黃金雨時，要拿大水桶去接，而不是拿頂針（When it's raining gold, reach for a bucket, not a thimble）』。",
+      "強調絕不依賴短期商業本票或陌生人的善意，永遠保留至少200億美元現金作為堡壘級資產負債表。"
+    ],
+    keyDeals: "340億美元全資併購 BNSF 鐵路（波克夏史上最大併購）；增持沃爾瑪與埃克森美孚",
+    quoteEn: "Big opportunities come infrequently. When it's raining gold, reach for a bucket, not a thimble.",
+    quoteZh: "大好機會並不常來。當天下起黃金雨時，要拿水桶去接，而不是拿頂針。",
+    tags: ["BNSF鐵路", "押注美國", "天下黃金雨", "實業轉型"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/2009ltr.pdf"
+  },
+  {
+    year: 2010,
+    label: "2010",
+    author: "Warren E. Buffett",
+    era: "2007–2016 金融海嘯與實業帝國",
+    brk: 21.4, sp500: 15.1, cpi: 1.6, fedRate: 0.18, usGdp: 2.7,
+    crisis: false,
+    title: "歐債危機初現、現金堡壘哲學與陶德·庫姆斯加入",
+    macroTitle: "希臘爆發主權債務危機、聯準會啟動 QE2、美股穩健復甦",
+    macro: "2010年美國經濟重返正成長（2.7%），但歐洲爆發希臘主權債務危機並蔓延至歐豬五國；5月美股出現『閃電崩盤（Flash Crash）』。聯準會於年底推出 QE2，S&P 500 上漲15.1%，波克夏大漲21.4%。",
+    highlights: [
+      "引入新一代投資經理人陶德·庫姆斯（Todd Combs），啟動波克夏投資團隊的世代交替。",
+      "深刻論述『現金就像氧氣』：平時沒人注意到它的存在，但一旦缺氧幾分鐘就會致命，波克夏永遠不會為了多賺一點收益而犧牲流動性安全。",
+      "引用1939年祖父 Ernest Buffett 寫給叔叔的家書，傳承家族『儲備應急資金、量入為出』的財務基因。",
+      "BNSF 併入首年即展現強大獲利能力，成為波克夏非保險事業的頭號獲利支柱。"
+    ],
+    keyDeals: "聘任陶德·庫姆斯（Todd Combs）為投資經理；BNSF 併購完成並首年貢獻25億美元稅後淨利",
+    quoteEn: "Cash, though, is to a business as oxygen is to an individual: never thought about when it is present, the only thing in mind when it is absent.",
+    quoteZh: "現金之於企業，就像氧氣之於個人：擁有時從不察覺，一旦失去卻是腦中唯一想到的事。",
+    tags: ["現金如氧氣", "接班團隊", "流動性安全"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/2010ltr.pdf"
+  },
+  {
+    year: 2011,
+    label: "2011",
+    author: "Warren E. Buffett",
+    era: "2007–2016 金融海嘯與實業帝國",
+    brk: -4.7, sp500: 2.1, cpi: 3.2, fedRate: 0.1, usGdp: 1.6,
+    crisis: true,
+    title: "三大資產類別剖析（貨幣、黃金、生產性資產）與重押美國銀行",
+    macroTitle: "標普首度下調美國AAA主權評級、歐債危機惡化、日本311大地震",
+    macro: "2011年全球黑天鵝頻傳：日本311強震與福島核災、歐債危機蔓延至義大利與西班牙、8月標普歷史性下調美國主權信評。金價一度衝破1,900美元，S&P 500全年幾乎持平（+2.1%）。",
+    highlights: [
+      "發表投資界最具影響力的《三大資產類別比較》：(1) 貨幣計價資產（債券/存款，最安全的外表下藏著最致命的通膨侵蝕）；(2) 非生產性資產（黃金，只靠博傻理論且不會生蛋）；(3) 生產性資產（企業、農場、房產，長期唯一能戰勝通膨並創造複利的王者）。",
+      "在市場恐慌歐債與銀行股暴跌之際，巴菲特於泡澡時靈機一動，拍板注資美國銀行（Bank of America）50億美元特別股＋7億股認股權證（日後創造逾數百億美元暴利）。",
+      "斥資90億美元收購特種化學巨頭路博潤（Lubrizol），並破天荒投入109億美元買進科技股 IBM，同時延攬第二位投資經理泰德·韋斯勒（Ted Weschler）。"
+    ],
+    keyDeals: "50億美元注資美國銀行（BAC）；90億美元收購路博潤（Lubrizol）；109億美元建倉 IBM；聘任 Ted Weschler",
+    quoteEn: "Whether the currency a century from now is based on gold, seashells, shark teeth, or a piece of paper, people will be willing to exchange a couple of minutes of their daily labor for a Coca-Cola or some See's peanut brittle.",
+    quoteZh: "無論一百年後的貨幣是黃金、貝殼、鯊魚牙齒還是紙張，人們永遠願意用幾分鐘的勞動去換一瓶可口可樂或一盒喜詩花生糖。",
+    tags: ["三大資產類別", "黃金批判", "美國銀行", "IBM"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/2011ltr.pdf"
+  },
+  {
+    year: 2012,
+    label: "2012",
+    author: "Warren E. Buffett",
+    era: "2007–2016 金融海嘯與實業帝國",
+    brk: 16.8, sp500: 16.0, cpi: 2.1, fedRate: 0.14, usGdp: 2.3,
+    crisis: false,
+    title: "為何波克夏不發股利？『自製股利』數學證明與收購亨氏",
+    macroTitle: "德拉吉宣示『不惜一切代價』拯救歐元、聯準會推出無限量 QE3",
+    macro: "2012年歐洲央行總裁德拉吉一句『Whatever it takes』穩住歐債危機，聯準會推出無限期 QE3 購債計畫。全球風險資產大漲，S&P 500漲16.0%，波克夏漲16.8%。",
+    highlights: [
+      "用極具說服力的數學實例回應股東『為何波克夏不配發現金股利』：只要保留盈餘能以高於帳面價值的倍率創造市價，股東每年自行賣出3.2%持股（自製股利）所獲得的現金與剩餘內在價值，都遠勝公司直接發放現金股利。",
+      "宣布將波克夏庫藏股回購上限由帳面價值的1.1倍提高至1.2倍，強化股價下檔保護。",
+      "攜手 3G Capital 斥資280億美元聯手收購食品巨頭亨氏（H.J. Heinz），並收購28家美國地方報紙。"
+    ],
+    keyDeals: "聯手 3G Capital 收購亨氏（Heinz）；提高庫藏股回購門檻至1.2倍P/B",
+    quoteEn: "A company that retains earnings and earns high returns on them is doing far more for shareholders than one that pays out dividends.",
+    quoteZh: "一家保留盈餘並能創造高資本回報的企業，對股東的貢獻遠大於直接派發現金股利的公司。",
+    tags: ["股利與自製股利", "庫藏股", "亨氏併購"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/2012ltr.pdf"
+  },
+  {
+    year: 2013,
+    label: "2013",
+    author: "Warren E. Buffett",
+    era: "2007–2016 金融海嘯與實業帝國",
+    brk: 32.7, sp500: 32.4, cpi: 1.5, fedRate: 0.11, usGdp: 2.1,
+    crisis: false,
+    title: "內布拉斯加農場故事與遺囑『90/10 指數基金配置』",
+    macroTitle: "聯準會『縮減恐慌（Taper Tantrum）』、美股創1997年來最佳年度（+32.4%）",
+    macro: "2013年美國經濟穩健擴張、通膨溫和（1.5%），雖然柏南克5月暗示縮減購債一度引發債市震盪，但美股勢如破竹大漲32.4%，波克夏以32.7%緊追並小幅勝出。",
+    highlights: [
+      "透過親身購買『400英畝內布拉斯加農場』與『紐約大學旁商辦』的真實案例，傳授最純粹的投資心法：聚焦資產本身的產出能力，而非每天盯著股價波動；『市場上根本沒有人天天幫你的農場報價，你依然能靠它致富』。",
+      "公開個人遺囑對妻子信託基金的配置指示：『10%投入短期美國國庫券，90%投入極低費率的 Vanguard S&P 500 指數基金』，成為全球散戶資產配置的黃金標準。",
+      "波克夏能源斥資56億美元收購內華達電力公司 NV Energy。"
+    ],
+    keyDeals: "56億美元收購 NV Energy；遺囑90/10指數配置法正式曝光",
+    quoteEn: "Put 10% of the cash in short-term government bonds and 90% in a very low-cost S&P 500 index fund. (I suggest Vanguard's.)",
+    quoteZh: "將10%現金投入短期美國公債，90%投入極低費率的 S&P 500 指數基金（我建議先鋒領航 Vanguard）。",
+    tags: ["90/10遺囑配置", "農場故事", "指數基金", "基本面思維"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/2013ltr.pdf"
+  },
+  {
+    year: 2014,
+    label: "2014",
+    author: "Warren E. Buffett",
+    era: "2007–2016 金融海嘯與實業帝國",
+    brk: 27.0, sp500: 13.7, cpi: 1.6, fedRate: 0.09, usGdp: 2.5,
+    crisis: false,
+    title: "波克夏50週年紀念特刊：巴菲特與蒙格雙筆展望下一個50年",
+    macroTitle: "葉倫接任聯準會主席、QE3 正式退場、油價下半年腰斬",
+    macro: "2014年葉倫（Janet Yellen）成為聯準會首位女性主席並平穩結束 QE3，美國頁岩油革命導致國際油價從100美元腰斬至50美元。波克夏大漲27.0%，遠勝 S&P 500 的13.7%。",
+    highlights: [
+      "迎來巴菲特執掌波克夏50週年（1965–2014），破例由巴菲特與查理·蒙格分別獨立撰寫《波克夏的過去、現在與未來》，兩人首次在信中點名『格雷格·阿貝爾（Greg Abel）』與『阿吉特·賈恩（Ajit Jain）』為頂級接班人選。",
+      "揭示波克夏從1965年每股19美元成長至2014年逾22萬美元的驚人歷史（市值總漲幅1,826,163%）。",
+      "深刻剖析『波動率不等於風險』：對於長期投資人，持有分散化美股組合的實質購買力風險，其實遠低於持有低利率的『無風險』現金與債券。"
+    ],
+    keyDeals: "47億美元收購金頂電池（Duracell）；收購全美最大汽車經銷商 Van Tuyl（後更名為 Berkshire Hathaway Automotive）",
+    quoteEn: "Volatility is far from synonymous with risk. Popular formulas that equate the two terms lead students, investors and CEOs astray.",
+    quoteZh: "波動率遠非風險的同義詞。將兩者劃上等號的流行公式，誤導了無數學生、投資人與執行長。",
+    tags: ["50週年特刊", "蒙格專文", "接班點名", "風險與波動"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/2014ltr.pdf"
+  },
+  {
+    year: 2015,
+    label: "2015",
+    author: "Warren E. Buffett",
+    era: "2007–2016 金融海嘯與實業帝國",
+    brk: -12.5, sp500: 1.4, cpi: 0.1, fedRate: 0.13, usGdp: 2.9,
+    crisis: false,
+    title: "372億美元收購精密鑄件（PCC）與駁斥『美國衰落論』",
+    macroTitle: "中國811匯改與股災、聯準會金融海嘯後首度升息、油價續崩",
+    macro: "2015年全球市場因中國經濟放緩與油價暴跌而劇烈震盪，聯準會於12月實施近十年來首度升息。S&P 500全年微漲1.4%，波克夏因能源、重工與美國運通回檔下跌12.5%。",
+    highlights: [
+      "斥資372億美元收購航太與工業零組件龍頭精密鑄件公司（Precision Castparts, PCC），成為波克夏史上金額最高的全資收購（日後在2020年疫情重創航空業時大幅減記98億美元，巴菲特坦承買貴了）。",
+      "回應大選年社會對美國經濟停滯的悲觀情緒，寫下充滿力量的樂觀篇章：『過去240年來，做空美國是一個致命的錯誤；美國今日出生的嬰兒，是人類歷史上最幸運的一代』。",
+      "促成卡夫（Kraft）與亨氏（Heinz）世紀合併，成立全球第五大食品飲料巨頭卡夫亨氏。"
+    ],
+    keyDeals: "372億美元收購 Precision Castparts（PCC）；促成卡夫亨氏（Kraft Heinz）合併",
+    quoteEn: "For 240 years it's been a terrible mistake to bet against America, and now is no time to start.",
+    quoteZh: "240年來，做空美國一直是一個可怕的錯誤，現在絕不是開始做空的時候。",
+    tags: ["PCC併購", "美國樂觀論", "卡夫亨氏", "生產力複利"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/2015ltr.pdf"
+  },
+  {
+    year: 2016,
+    label: "2016",
+    author: "Warren E. Buffett",
+    era: "2007–2016 金融海嘯與實業帝國",
+    brk: 23.4, sp500: 12.0, cpi: 1.3, fedRate: 0.4, usGdp: 1.8,
+    crisis: false,
+    title: "世紀建倉蘋果（Apple）、十年對賭完勝避險基金與移民貢獻",
+    macroTitle: "英國脫歐公投、川普當選美國總統、美股『川普行情』啟動",
+    macro: "2016年全球政治黑天鵝頻出，英國公投脫歐、川普當選美國總統，但市場迅速轉向押注減稅與財政刺激，推動美股強漲12.0%，波克夏大漲23.4%。",
+    highlights: [
+      "波克夏在投資經理率先買進後，由巴菲特親自大舉加碼蘋果（Apple），將其視為具備無敵生態系與高黏著度的『消費品帝國』而非單純科技股——這筆投資日後成為人類投資史上單筆獲利金額最高的神作（獲利逾千億美元）。",
+      "公布與 Protégé Partners 避險基金『十年百萬美元賭局』的壓倒性領先數據，並向低費率指數基金之父約翰·柏格（Jack Bogle）致敬：『若要立一座雕像紀念對美國投資人貢獻最大的人，那必定是柏格』。",
+      "出人意料地大買美國四大航空股（達美、美國航空、西南、聯合航空），並強調美國經濟奇蹟離不開『移民與市場活力』。"
+    ],
+    keyDeals: "開始大舉建倉蘋果（Apple）；同時買進美國四大航空股；十年賭局提前鎖定勝局",
+    quoteEn: "If a statue is ever erected to honor the person who has done the most for American investors, the hands-down choice should be Jack Bogle.",
+    quoteZh: "如果將來要為對美國投資人貢獻最大的人立一座雕像，毫無疑問應該屬於約翰·柏格。",
+    tags: ["蘋果建倉", "十年賭局", "約翰柏格", "美國經濟奇蹟"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/2016ltr.pdf"
+  }
+];

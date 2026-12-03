@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Berkshire Intelligence｜巴菲特致股東信 50 年全集（1977–2026）</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-nav">
+    <div class="site-nav-inner">
+      <a class="nav-brand" href="#/">
+        <span class="nav-brand-dot">BH</span>
+        <span>Berkshire Intelligence · 1977–2026</span>
+      </a>
+      <nav class="nav-menu" aria-label="主導覽">
+        <a href="#/">儀表板總覽</a>
+        <a href="#/#charts">複利與總經圖表</a>
+        <a href="#/#years">50 年信件庫</a>
+        <a href="#/#timeline">雙向 Alpha 時間軸</a>
+        <a href="#/#report">完整財務報表</a>
+        <a href="#/translate" style="color:var(--gold);">🌐 萬用文件翻譯</a>
+      </nav>
+      <div class="nav-right">
+        <div class="nav-search-wrap">
+          <input type="search" id="globalSearch" class="nav-search" placeholder="搜尋年份、通膨、蘋果、護城河..." autocomplete="off" />
+          <span class="nav-search-icon">⌕</span>
+          <div class="search-dropdown" id="searchDropdown"></div>
+        </div>
+        <button class="btn btn-sm" id="btnTheme" title="切換深色／亮色模式">☀️ 亮色</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="bsl" id="appRoot"></main>
+
+  <script src="data/letters-part1.js"></script>
+  <script src="data/letters-part2.js"></script>
+  <script src="data/letters-part3.js"></script>
+  <script src="data/fulltext.js"></script>
+  <script src="data/fulltext_zh.js"></script>
+  <script src="data/videos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

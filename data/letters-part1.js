@@ -1,0 +1,427 @@
+// Berkshire Hathaway Shareholder Letters Metadata: 1977 - 1996
+window.BUFFETT_LETTERS_PART1 = [
+  {
+    year: 1977,
+    label: "1977",
+    author: "Warren E. Buffett",
+    era: "1977–1986 滯脹突圍與價值覺醒",
+    brk: 46.8, sp500: -7.4, cpi: 6.5, fedRate: 5.5, usGdp: 4.6,
+    crisis: false,
+    title: "選股四大準則與股東權益報酬率（ROE）",
+    macroTitle: "美國滯脹升溫、美股回檔、卡特政府上任",
+    macro: "1977年美國經濟處於第一次石油危機後的復甦期，但通膨率重新攀升至6.5%，美元走弱且貿易逆差擴大。美股表現疲弱，S&P 500全年下跌7.4%，許多優質企業股價跌破內在價值，反而為價值投資者創造了極佳的佈局窗口。",
+    highlights: [
+      "正式提出選股四大標準：我們能理解的業務、具長期良好前景、由誠實且有能力的人經營、價格極具吸引力。",
+      "強調衡量經營績效的核心指標是『股東權益報酬率（ROE）』，而非單純追求每股盈餘（EPS）成長。",
+      "剖析紡織業的結構性困境：資本密集、產品缺乏差異化，即使管理層再優秀也難以創造超額回報。",
+      "保險承保業務（特別是 National Indemnity）大幅改善，展現保險浮存金的複利威力。"
+    ],
+    keyDeals: "增持華盛頓郵報、收購水牛城晚報（Buffalo Evening News）、持續擴大 GEICO 與保險持股",
+    quoteEn: "We select our marketable equity securities in much the same way we would evaluate a business for acquisition in its entirety.",
+    quoteZh: "我們挑選公開市場股票的方式，與評估收購整家企業的方式完全相同。",
+    tags: ["選股原則", "ROE", "保險浮存金", "紡織困境"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/1977.html"
+  },
+  {
+    year: 1978,
+    label: "1978",
+    author: "Warren E. Buffett",
+    era: "1977–1986 滯脹突圍與價值覺醒",
+    brk: 14.5, sp500: 6.4, cpi: 7.6, fedRate: 7.9, usGdp: 5.5,
+    crisis: false,
+    title: "通膨隱憂與保險業的週期紀律",
+    macroTitle: "通膨逼近8%、聯準會啟動升息循環",
+    macro: "1978年美國通膨加速至7.6%，聯準會將聯邦基金利率大幅推升至近8%甚至年底破10%。企業獲利名目上看似成長，但扣除通膨後的實質資本回報率遭到嚴重侵蝕，市場對股票普遍悲觀。",
+    highlights: [
+      "闡述『長期持有』哲學：只要能以合理價格買進優秀企業的部分股權，就不必在意短期市場波動或急於賣出。",
+      "警告保險業的承保週期：當市場充斥不理性的低價競爭時，波克夏寧願放棄市佔率，也不願承接虧損保單。",
+      "首次深入討論多元化零售與喜詩糖果（See's Candies）的高資本效率，對比紡織廠的低回報。"
+    ],
+    keyDeals: "擴大投資 Safeco 保險、持續持有 Capital Cities 與華盛頓郵報",
+    quoteEn: "We are not concerned with whether the market quickly revalues upward securities that we believe are selling at bargain prices.",
+    quoteZh: "我們並不在乎市場是否會迅速重估我們認為處於便宜價格的證券。",
+    tags: ["保險紀律", "長期持有", "通膨"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/1978.html"
+  },
+  {
+    year: 1979,
+    label: "1979",
+    author: "Warren E. Buffett",
+    era: "1977–1986 滯脹突圍與價值覺醒",
+    brk: 102.5, sp500: 18.2, cpi: 11.3, fedRate: 11.2, usGdp: 3.2,
+    crisis: true,
+    title: "通膨這條『隱形大條蟲』與債券陷阱",
+    macroTitle: "第二次石油危機、伊朗革命、伏克爾出任聯準會主席",
+    macro: "1979年伊朗革命引爆第二次石油危機，油價翻倍，美國CPI飆升至11.3%。保羅·伏克爾（Paul Volcker）於8月接任聯準會主席，決心以極端緊縮貨幣政策擊潰通膨。商業週刊同年刊出著名封面《股票之死（The Death of Equities）》。",
+    highlights: [
+      "經典論述『通膨與稅負的雙重吞噬』：當通膨率加計所得稅率超過企業ROE時，股東的實質購買力其實是負成長。",
+      "痛批長期固定利率債券在高通膨時代是『沒收財富的契約』，波克夏大幅縮減長債部位。",
+      "波克夏股價單年暴漲102.5%，遠勝S&P 500的18.2%，驗證逆勢買進低估優質股的威力。"
+    ],
+    keyDeals: "大舉增持 GEICO 股票、持續買進低估的媒體與消費股",
+    quoteEn: "The inflation rate plus the percentage of capital that must be paid by the owner to transfer into his own pocket the annual earnings achieved by the business can be thought of as an 'investor's misery index'.",
+    quoteZh: "通膨率加上企業主將盈餘轉入自己口袋所需繳納的稅率，可視為『投資人痛苦指數』。",
+    tags: ["通膨", "債券風險", "資本配置"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/1979.html"
+  },
+  {
+    year: 1980,
+    label: "1980",
+    author: "Warren E. Buffett",
+    era: "1977–1986 滯脹突圍與價值覺醒",
+    brk: 32.8, sp500: 32.3, cpi: 13.5, fedRate: 13.4, usGdp: -0.3,
+    crisis: true,
+    title: "少數股權的『透視盈餘』與對抗通膨的企業特質",
+    macroTitle: "通膨見頂13.5%、聯邦利率衝破19%、美國經濟短暫衰退",
+    macro: "1980年美國陷入嚴重滯脹與短暫經濟衰退（GDP -0.3%），通膨達13.5%，聯準會將利率拉升至歷史高點，雷根於年底當選美國總統並宣示減稅與去管制改革。",
+    highlights: [
+      "提出『非控股股權的保留盈餘』觀念：會計報表只認列股利，但優秀企業將未分配盈餘高效率再投資，才是波克夏內在價值增長的核心引擎。",
+      "總結抗通膨企業的兩大特徵：(1) 具備輕易漲價的定價權；(2) 在不增加大量資本支出的情況下擴大業務量。",
+      "再次提醒：優秀經理人若跳進本質糟糕的行業，最後保全名聲的通常是那個糟糕的行業。"
+    ],
+    keyDeals: "持有 GEICO 股權達三分之一、投資通用食品（General Foods）與雷諾工業",
+    quoteEn: "Only businesses that can increase prices rather easily without fear of losing market share or unit volume, and can accommodate large dollar volume increases in business with only minor additional investment of capital, can adapt to inflation.",
+    quoteZh: "唯有能輕鬆漲價而不流失市佔、且僅需極少額外資本投入就能擴大營收的企業，才能真正適應通膨。",
+    tags: ["通膨", "定價權", "透視盈餘"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/1980.html"
+  },
+  {
+    year: 1981,
+    label: "1981",
+    author: "Warren E. Buffett",
+    era: "1977–1986 滯脹突圍與價值覺醒",
+    brk: 31.8, sp500: -5.0, cpi: 10.3, fedRate: 16.4, usGdp: 2.5,
+    crisis: true,
+    title: "青蛙王子併購陷阱與股東指定捐贈計畫",
+    macroTitle: "伏克爾震撼（Volcker Shock）、10年美債殖利率飆破15%",
+    macro: "1981年是高利率的巔峰，聯邦基金利率全年平均高達16.4%，美國於下半年進入戰後最嚴重的衰退之一。美股下跌5.0%，但波克夏逆勢大漲31.8%，展現極強防禦與選股能力。",
+    highlights: [
+      "提出著名的『青蛙王子（Toad & Princess）』比喻：許多CEO自以為親吻平庸企業就能把它變成王子，結果往往只是用高價買回一堆青蛙。",
+      "推出創新的『股東指定慈善捐贈計畫』，讓股東依持股比例決定波克夏的慈善捐款流向，體現合夥人文化。",
+      "重申波克夏偏好『經濟商譽（Economic Goodwill）』高、有形資產需求低的輕資產印鈔機。"
+    ],
+    keyDeals: "成立股東指定慈善捐贈機制、在低迷市場持續累積優質股權",
+    quoteEn: "Many managements apparently were overexposed in impressionable childhood years to the story in which the imprisoned handsome prince is released from a toad's body by a kiss from a beautiful princess.",
+    quoteZh: "許多企業管理層顯然在童年讀了太多青蛙王子的童話，誤以為自己的管理之吻能把平庸的企業變成王子。",
+    tags: ["併購紀律", "企業文化", "資本配置"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/1981.html"
+  },
+  {
+    year: 1982,
+    label: "1982",
+    author: "Warren E. Buffett",
+    era: "1977–1986 滯脹突圍與價值覺醒",
+    brk: 38.4, sp500: 21.4, cpi: 6.2, fedRate: 12.3, usGdp: -1.8,
+    crisis: true,
+    title: "股票發行紀律與大牛市的起點",
+    macroTitle: "失業率飆破10%、通膨急降、1982年8月美股展開18年大牛市",
+    macro: "1982年上半年美國深陷衰退（GDP -1.8%、失業率達10.8%），但伏克爾成功壓制通膨至6.2%並於夏季開始降息。1982年8月美股觸底強彈，正式開啟長達18年的史詩級多頭市場。",
+    highlights: [
+      "嚴厲批評隨意增發新股進行併購的行為：如果用被低估的自家股票去換取估值充分的標的，就是在稀釋原有股東的財富。",
+      "首次明確列出波克夏的『併購六大條件』，強調只收購大型、持續獲利、高ROE、管理層完備且業務簡單的企業。",
+      "水牛城晚報在競爭對手停刊後成為當地唯一報紙，展現地方壟斷媒體的強大獲利轉折。"
+    ],
+    keyDeals: "合併藍籌印花公司（Blue Chip Stamps）、持續增持雷諾與華盛頓郵報",
+    quoteEn: "When we issue shares in an acquisition, we want to be sure that we get at least as much intrinsic business value as we give.",
+    quoteZh: "當我們在併購中發行股票時，我們必須確保得到的內在企業價值至少等於我們付出的價值。",
+    tags: ["併購標準", "股權稀釋", "資本配置"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/1982.html"
+  },
+  {
+    year: 1983,
+    label: "1983",
+    author: "Warren E. Buffett",
+    era: "1977–1986 滯脹突圍與價值覺醒",
+    brk: 69.0, sp500: 22.4, cpi: 3.2, fedRate: 9.1, usGdp: 4.6,
+    crisis: false,
+    title: "經濟商譽 vs 會計商譽、以及『股東手冊』的誕生",
+    macroTitle: "美國經濟強勁復甦、通膨降至3.2%、雷根經濟學發威",
+    macro: "1983年美國走出衰退，GDP強彈4.6%，通膨降至3.2%，消費與企業投資全面回溫。美股連續第二年上漲逾22%，波克夏股價更飆升69.0%。",
+    highlights: [
+      "收購內布拉斯加家具城（Nebraska Furniture Mart），讚揚89歲創辦人B夫人（Rose Blumkin）驚人的經營效率與低成本優勢。",
+      "撰寫經典附錄《商譽及其攤銷》：深刻區分『經濟商譽（品牌與超額報酬能力）』與『會計商譽』，以喜詩糖果為例說明高護城河企業在通膨下的巨大優勢。",
+      "正式發表『企業主原則（Owner-Related Business Principles）』，奠定波克夏與股東的長期合夥契約。"
+    ],
+    keyDeals: "收購內布拉斯加家具城（NFM）80%股權",
+    quoteEn: "When a business is expected to earn high returns on unleveraged net tangible assets, the logical value of that business is far greater than its net tangible assets.",
+    quoteZh: "當一家企業能在無槓桿淨有形資產上創造高報酬時，其合理價值將遠高於帳面淨有形資產。",
+    tags: ["經濟商譽", "護城河", "企業主原則", "併購"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/1983.html"
+  },
+  {
+    year: 1984,
+    label: "1984",
+    author: "Warren E. Buffett",
+    era: "1977–1986 滯脹突圍與價值覺醒",
+    brk: -2.7, sp500: 6.1, cpi: 4.3, fedRate: 10.2, usGdp: 7.2,
+    crisis: false,
+    title: "庫藏股的黃金法則與股利分配哲學",
+    macroTitle: "美國GDP高速成長7.2%、美元強勢、雷根連任",
+    macro: "1984年美國經濟創下7.2%的高速成長，失業率穩步下滑，但聯準會為防通膨回溫一度小幅升息。市場進入盤整期，S&P 500漲6.1%，波克夏股價小跌2.7%（帳面價值仍增13.6%）。",
+    highlights: [
+      "經典解析『庫藏股回購』：唯有在股價明顯低於保守估計的內在價值時，買回自家股票才是對留任股東最有利的資本配置。",
+      "提出著名的『1美元測試（One-Dollar Premise）』：企業保留每1美元盈餘，長期至少必須創造超過1美元的市場價值，否則就應透過股利發還股東。",
+      "批判華爾街對『帳面會計數字』的過度迷戀，呼籲投資人關注實質經濟現金流。"
+    ],
+    keyDeals: "買進華盛頓公用電力系統（WPPSS）違約高收益債券（大獲全勝）",
+    quoteEn: "When companies with outstanding businesses and comfortable financial positions find their shares selling far below intrinsic value in the marketplace, no alternative action can benefit shareholders as surely as repurchases.",
+    quoteZh: "當擁有卓越業務與穩健財務的公司發現股價遠低於內在價值時，沒有任何行動比回購自家股票更能造福股東。",
+    tags: ["庫藏股", "股利政策", "1美元測試"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/1984.html"
+  },
+  {
+    year: 1985,
+    label: "1985",
+    author: "Warren E. Buffett",
+    era: "1977–1986 滯脹突圍與價值覺醒",
+    brk: 93.7, sp500: 31.6, cpi: 3.6, fedRate: 8.1, usGdp: 4.2,
+    crisis: false,
+    title: "關閉原始紡織廠的深刻反省與 Capital Cities/ABC 世紀併購",
+    macroTitle: "廣場協議簽署、美元走貶、美股大漲31.6%",
+    macro: "1985年五大工業國簽署《廣場協議》引導美元有序貶值，利率走低刺激股市大漲31.6%。波克夏受惠於保險業費率大幅回升與重大併購，股價單年狂飆93.7%。",
+    highlights: [
+      "正式關閉經營逾20年的原始紡織事業，坦承當初因貪圖便宜買下波克夏是『菸蒂股』教訓，並寫下經典名言：『若企業本身經濟體質糟糕，再優秀的管理層也無力回天』。",
+      "協助湯姆·墨菲（Tom Murphy）的大都會傳播（Capital Cities）收購 ABC 電視網，波克夏出資5.17億美元成為最大股東。",
+      "提出『機構從眾效應（Institutional Imperative）』：企業往往盲目模仿同業、為擴張而擴張，而非理性配置資本。"
+    ],
+    keyDeals: "關閉波克夏原始紡織廠；投資5.17億美元支持 Capital Cities 收購 ABC；收購 Scott Fetzer",
+    quoteEn: "Should you find yourself in a chronically leaking boat, energy devoted to changing vessels is likely to be more productive than energy devoted to patching leaks.",
+    quoteZh: "如果你發現自己坐在一艘長期漏水的船上，把精力花在換船上，遠比花在補漏上更有成效。",
+    tags: ["紡織教訓", "機構從眾效應", "併購", "護城河"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/1985.html"
+  },
+  {
+    year: 1986,
+    label: "1986",
+    author: "Warren E. Buffett",
+    era: "1977–1986 滯脹突圍與價值覺醒",
+    brk: 14.2, sp500: 18.6, cpi: 1.9, fedRate: 6.8, usGdp: 3.5,
+    crisis: false,
+    title: "定義『股東盈餘（Owner Earnings）』與恐懼貪婪法則",
+    macroTitle: "油價崩跌、通膨降至1.9%、美國1986年稅改法案通過",
+    macro: "1986年沙烏地阿拉伯增產導致油價腰斬，美國通膨降至1.9%的20年低點。國會通過重大稅制改革降低最高邊際稅率，股市延續牛市上漲18.6%，但垃圾債槓桿收購（LBO）開始過熱。",
+    highlights: [
+      "在附錄中首次精確定義『股東盈餘（Owner Earnings）』＝淨利＋折舊攤銷－維持競爭力所需的資本支出，至今仍是全球價值投資者計算自由現金流的聖經公式。",
+      "發表流傳千古的投資警句：『在別人貪婪時恐懼，在別人恐懼時貪婪』，指出此時美股估值已高，波克夏幾乎找不到便宜股票可買。",
+      "強調保險業高利潤時期只是暫時的，市場資金湧入很快就會破壞承保紀律。"
+    ],
+    keyDeals: "收購 Fechheimer 制服公司、因市場過熱幾乎未在公開市場買股",
+    quoteEn: "We simply attempt to be fearful when others are greedy and to be greedy only when others are fearful.",
+    quoteZh: "我們只是試圖在別人貪婪時保持恐懼，並在別人恐懼時才變得貪婪。",
+    tags: ["股東盈餘", "逆向投資", "估值紀律"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/1986.html"
+  },
+  {
+    year: 1987,
+    label: "1987",
+    author: "Warren E. Buffett",
+    era: "1987–1996 護城河與超級消費股",
+    brk: 4.6, sp500: 5.1, cpi: 3.6, fedRate: 6.7, usGdp: 3.5,
+    crisis: true,
+    title: "『市場先生（Mr. Market）』經典寓言與黑色星期一",
+    macroTitle: "1987年10月19日『黑色星期一』道瓊單日暴跌22.6%",
+    macro: "1987年葛林斯潘（Alan Greenspan）接任聯準會主席。10月19日發生史上最大單日崩盤『黑色星期一』，道瓊工業指數單日暴跌22.6%。所幸聯準會迅速注入流動性，S&P 500全年奇蹟般收紅5.1%。",
+    highlights: [
+      "在崩盤當年重新詮釋恩師班傑明·葛拉漢的『市場先生（Mr. Market）』寓言：市場是你的僕人，而非你的老師，它的情緒化報價是你的機會而非風險。",
+      "宣示核心持股的『永久持有』承諾：無論市場如何瘋狂，波克夏不會出售 Capital Cities、GEICO 與華盛頓郵報。",
+      "買進所羅門兄弟（Salomon Brothers）7億美元特別股，展現危機中提供流動性的獨特優勢。"
+    ],
+    keyDeals: "投資7億美元購入所羅門兄弟可轉換特別股",
+    quoteEn: "Mr. Market is there to serve you, not to guide you. It is his pocketbook, not his wisdom, that you will find useful.",
+    quoteZh: "市場先生的存在是為了服務你，而不是指導你；對你有用的是他的錢包，而不是他的智慧。",
+    tags: ["市場先生", "股災應對", "特別股", "永久持有"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/1987.html"
+  },
+  {
+    year: 1988,
+    label: "1988",
+    author: "Warren E. Buffett",
+    era: "1977–1986 → 1987–1996 護城河與超級消費股".replace("1977–1986 → ", ""),
+    brk: 59.3, sp500: 16.6, cpi: 4.1, fedRate: 7.6, usGdp: 4.2,
+    crisis: false,
+    title: "世紀買進可口可樂與『最喜歡的持有期限是永遠』",
+    macroTitle: "黑色星期一後市場迅速修復、美股大漲16.6%、老布希當選",
+    macro: "1988年美國經濟未受1987年股災拖累，GDP穩健成長4.2%。槓桿收購（LBO）狂潮達到頂峰（如 RJR Nabisco 併購案），金融市場流動性充沛。",
+    highlights: [
+      "大舉買進超過10億美元的可口可樂（Coca-Cola）股票，成為波克夏史上最著名的投資之一，象徵巴菲特全面從『便宜菸蒂股』轉向『合理價格買進偉大企業』。",
+      "寫下傳世名句：『當我們持有優秀企業與傑出管理層的股票時，我們最喜歡的持有期限是永遠（forever）』。",
+      "在紐交所掛牌上市（NYSE），卻同時公開警告：不要因為換了交易所或追求高周轉率而進行短線投機。",
+      "深入解釋套利交易（Arbitrage）的機率思維與嚴格風險控管。"
+    ],
+    keyDeals: "斥資逾10億美元大舉建倉可口可樂（Coca-Cola）；波克夏於紐交所掛牌",
+    quoteEn: "When we own portions of outstanding businesses with outstanding managements, our favorite holding period is forever.",
+    quoteZh: "當我們持有卓越企業與傑出管理層的部分股權時，我們最喜歡的持有期限是永遠。",
+    tags: ["可口可樂", "永久持有", "超級消費股", "套利"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/1988.html"
+  },
+  {
+    year: 1989,
+    label: "1989",
+    author: "Warren E. Buffett",
+    era: "1987–1996 護城河與超級消費股",
+    brk: 84.6, sp500: 31.7, cpi: 4.8, fedRate: 9.2, usGdp: 3.7,
+    crisis: false,
+    title: "25週年深刻自省：告別菸蒂股、擁抱護城河",
+    macroTitle: "柏林圍牆倒塌、冷戰結束序幕、日本泡沫見頂",
+    macro: "1989年柏林圍牆倒塌象徵冷戰終結，全球化迎來新紀元。日本日經指數於年底創下38,915點歷史泡沫高點；美國儲貸危機（S&L Crisis）發酵，但美股仍強漲31.7%，波克夏更暴漲84.6%。",
+    highlights: [
+      "執掌波克夏25週年，撰寫經典章節《前25年的教訓》，公開承認過去買進便宜『菸蒂股』是一場錯誤的演練。",
+      "歸功於查理·蒙格（Charlie Munger）的啟發，提出核心準則：『用合理價格買進一家非凡的企業，遠勝於用非凡的便宜價格買進一家普通的企業』。",
+      "投資吉列（Gillette）6億美元可轉換特別股，同時買進美國航空（USAir）特別股（日後成為經典反面教材）。",
+      "收購 Borsheims 珠寶公司，強調只與自己喜歡、信任且敬佩的人做生意。"
+    ],
+    keyDeals: "投資吉列（Gillette）6億美元、美國航空（USAir）3.58億美元、收購 Borsheims",
+    quoteEn: "It's far better to buy a wonderful company at a fair price than a fair company at a wonderful price.",
+    quoteZh: "用合理的價格買進一家非凡的企業，遠勝於用非凡的價格買進一家普通的企業。",
+    tags: ["蒙格啟發", "護城河", "菸蒂股教訓", "25週年"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/1989.html"
+  },
+  {
+    year: 1990,
+    label: "1990",
+    author: "Warren E. Buffett",
+    era: "1987–1996 護城河與超級消費股",
+    brk: -23.1, sp500: -3.1, cpi: 5.4, fedRate: 8.1, usGdp: 1.9,
+    crisis: true,
+    title: "危機抄底富國銀行與批判『垃圾債券與槓桿』",
+    macroTitle: "伊拉克入侵科威特、美國儲貸危機、銀行股崩盤",
+    macro: "1990年伊拉克入侵科威特引爆波斯灣戰爭與油價飆漲，疊加美國儲貸協會（S&L）危機與商業地產崩跌，美國進入經濟衰退。銀行股遭到市場全面拋售，波克夏股價亦回跌23.1%。",
+    highlights: [
+      "在市場極度恐慌加州房地產崩盤之際，逆勢大舉買進富國銀行（Wells Fargo）近10%股權，示範如何在危機中以極低估值買進管理卓越的銀行。",
+      "寫下對槓桿的警世名言：『只有當潮水退去時，你才知道誰在裸泳』（早於2001年即闡述槓桿在順境中掩蓋弱點的本質）。",
+      "闡述『樂觀主義是理性買家的敵人』：經濟悲觀與壞消息才是長期投資人能用低價買入資產的最佳朋友。"
+    ],
+    keyDeals: "逆勢斥資2.9億美元大買富國銀行（Wells Fargo）近10%股權",
+    quoteEn: "The most common cause of low prices is pessimism—sometimes pervasive, sometimes specific to a company or industry. We want to do business in such an environment.",
+    quoteZh: "低價最常見的原因就是悲觀情緒——有時是全面性的，有時針對特定公司或產業。我們正渴望在這種環境中做生意。",
+    tags: ["危機入市", "富國銀行", "銀行業", "逆向投資"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/1990.html"
+  },
+  {
+    year: 1991,
+    label: "1991",
+    author: "Warren E. Buffett",
+    era: "1987–1996 護城河與超級消費股",
+    brk: 35.6, sp500: 30.5, cpi: 4.2, fedRate: 5.7, usGdp: -0.1,
+    crisis: false,
+    title: "經濟特許權（Franchise）vs 一般企業、與所羅門危機拆彈",
+    macroTitle: "蘇聯解體、波斯灣戰爭迅速結束、聯準會連續降息",
+    macro: "1991年波斯灣戰爭速戰速決，蘇聯於年底解體。美國雖經歷溫和衰退（GDP -0.1%），但聯準會大幅降息至5.7%刺激股市強彈30.5%。同年華爾街爆發所羅門兄弟國債投標醜聞，巴菲特臨危受命出任臨時董事長。",
+    highlights: [
+      "精闢區分『經濟特許權（Economic Franchise）』與『一般業務（Business）』：特許權企業提供客戶渴望、無替代品且不受價格管制的產品，即使偶爾管理不善也能存活；一般業務則必須成為最低成本生產者。",
+      "臨危受命接管陷入倒閉邊緣的所羅門兄弟，在國會發表名言：『為公司虧錢我會體諒，但只要損害公司絲毫聲譽，我將毫不留情』。",
+      "檢視『透視盈餘（Look-through Earnings）』，展示波克夏核心持股的真實獲利能力遠高於帳面股利。"
+    ],
+    keyDeals: "巴菲特出任所羅門兄弟臨時董事長化解倒閉危機；增持金氏世界紀錄級品牌吉列與可口可樂",
+    quoteEn: "An economic franchise arises from a product or service that: (1) is needed or desired; (2) is thought by its customers to have no close substitute and; (3) is not subject to price regulation.",
+    quoteZh: "經濟特許權源於一種產品或服務：(1)被需要或渴望；(2)客戶認為沒有相近替代品；(3)不受價格管制。",
+    tags: ["經濟特許權", "護城河", "聲譽風險", "透視盈餘"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/1991.html"
+  },
+  {
+    year: 1992,
+    label: "1992",
+    author: "Warren E. Buffett",
+    era: "1987–1996 護城河與超級消費股",
+    brk: 29.8, sp500: 7.6, cpi: 3.0, fedRate: 3.5, usGdp: 3.5,
+    crisis: false,
+    title: "粉碎『價值股 vs 成長股』的假二分法",
+    macroTitle: "柯林頓當選美國總統、利率降至3.5%、安德魯颶風重創保險業",
+    macro: "1992年美國經濟溫和復甦（GDP 3.5%），聯準會將利率壓低至3.5%的30年低點。8月『安德魯颶風』重創佛羅里達，造成當時史上最大保險理賠損失，卻反而讓資本雄厚的波克夏超巨災再保業務站上風口。",
+    highlights: [
+      "徹底駁斥華爾街將投資人分為『價值型』與『成長型』的標籤：『成長永遠是價值計算的一部分，兩者密不可分』。",
+      "以高爾夫球與約翰·伯爾·威廉斯的現金流折現模型（DCF），清楚界定『內在價值（Intrinsic Value）』的本質。",
+      "痛批高階主管股票選擇權（Stock Options）不計入費用的會計漏洞：『如果選擇權不是薪酬，那是什麼？如果薪酬不是費用，那是什麼？』"
+    ],
+    keyDeals: "投資通用動力（General Dynamics）；在安德魯颶風後逆勢承接巨災再保保單",
+    quoteEn: "Most analysts feel they must choose between two approaches customarily thought to be in opposition: 'value' and 'growth.' In our opinion, the two approaches are joined at the hip: Growth is always a component in the calculation of value.",
+    quoteZh: "多數分析師誤以為必須在『價值』與『成長』之間二選一；在我們看來，兩者根本密不可分：成長永遠是計算價值的組成部分。",
+    tags: ["價值與成長", "內在價值", "股票選擇權", "巨災保險"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/1992.html"
+  },
+  {
+    year: 1993,
+    label: "1993",
+    author: "Warren E. Buffett",
+    era: "1987–1996 護城河與超級消費股",
+    brk: 38.9, sp500: 10.1, cpi: 3.0, fedRate: 3.0, usGdp: 2.8,
+    crisis: false,
+    title: "集中投資的真諦、指數基金推薦與『無知者的分散』",
+    macroTitle: "低利率低通膨黃金期、網際網路瀏覽器 Mosaic 問世",
+    macro: "1993年美國處於3%低通膨、3%低利率的舒適環境，歐盟正式成立，全球化與資訊革命悄然起飛。S&P 500上漲10.1%，波克夏大漲38.9%。",
+    highlights: [
+      "首度公開推薦一般投資人定期定額買進低成本『指數基金（Index Funds）』：『透過定期投資指數基金，一無所知的投資人實際上可以打敗大多數專業投資專家』。",
+      "為集中投資辯護：對於真正懂企業的『知情投資人（Know-something investor）』而言，過度分散只是對無知的保護，反而會降低回報並增加風險。",
+      "反諷『Beta 係數』不等於風險：真正衡量投資風險的，是長期購買力受損的機率，而非股價短期波動率。",
+      "收購 Dexter 鞋業（以波克夏股票支付）——日後被巴菲特自評為『生涯最慘痛的失誤』。"
+    ],
+    keyDeals: "以價值4.33億美元的波克夏股票收購 Dexter 鞋業（事後因外國低價競爭歸零）",
+    quoteEn: "By periodically investing in an index fund, the know-nothing investor can actually out-perform most investment professionals.",
+    quoteZh: "透過定期定額投資指數基金，一無所知的投資人實際上能打敗大多數專業投資專家。",
+    tags: ["指數基金", "集中投資", "風險定義", "併購失誤"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/1993.html"
+  },
+  {
+    year: 1994,
+    label: "1994",
+    author: "Warren E. Buffett",
+    era: "1987–1996 護城河與超級消費股",
+    brk: 25.0, sp500: 1.3, cpi: 2.6, fedRate: 4.2, usGdp: 4.0,
+    crisis: false,
+    title: "忽略總體經濟預測、聚焦可預測的商業本質",
+    macroTitle: "聯準會突襲式連環升息引發『1994年債市大屠殺』",
+    macro: "1994年聯準會在一年內將利率從3%急升至5.5%，引發全球債市劇烈拋售與墨西哥披索危機。美股全年橫盤僅漲1.3%，但波克夏憑藉優質消費股與保險獲利逆勢大漲25.0%。",
+    highlights: [
+      "明確表態不依賴總體經濟與政治預測來做投資決策：『如果因為擔心短期經濟波動而放棄買進一家好企業，簡直愚不可及』。",
+      "大舉建倉美國運通（American Express），成為可口可樂、吉列之外的又一超級核心持股。",
+      "公開檢討1989年投資美國航空（USAir）特別股的慘痛教訓，宣布大幅減記帳面價值，強調『對航空業的資本黑洞要有清醒認知』。"
+    ],
+    keyDeals: "大舉買進美國運通（American Express）；減記美國航空（USAir）投資",
+    quoteEn: "We will continue to ignore political and economic forecasts, which are an expensive distraction for many investors and businessmen.",
+    quoteZh: "我們將繼續忽略政治與經濟預測，對許多投資人與企業家而言，那只是昂貴的分心干擾。",
+    tags: ["忽略宏觀預測", "美國運通", "航空業教訓"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/1994.html"
+  },
+  {
+    year: 1995,
+    label: "1995",
+    author: "Warren E. Buffett",
+    era: "1987–1996 護城河與超級消費股",
+    brk: 57.4, sp500: 37.6, cpi: 2.8, fedRate: 5.8, usGdp: 2.7,
+    crisis: false,
+    title: "全面併購 GEICO 與保險浮存金的核動力引擎",
+    macroTitle: "美國經濟軟著陸、Netscape 上市點燃網際網路熱潮、S&P 500狂飆37.6%",
+    macro: "1995年聯準會成功實現經濟『軟著陸』，科技股與美股全面噴出，S&P 500全年大漲37.6%，波克夏更飆升57.4%。網景（Netscape）IPO揭開矽谷網路狂潮序幕。",
+    highlights: [
+      "斥資23億美元收購 GEICO 剩餘49%股權，使其成為波克夏100%全資子公司，完成巴菲特自1951年拜訪羅里默·戴維森（Lorimer Davidson）以來的45年夙願。",
+      "深度剖析 GEICO 的低成本直銷模式：將低成本轉化為低保費，形成對手無法複製的飛輪護城河。",
+      "解釋波克夏保險浮存金（Float）已達36億美元，且長期承保成本低於零，等同於『別人付錢請你借錢來投資』。"
+    ],
+    keyDeals: "23億美元收購 GEICO 剩餘49%股權實現100%控股；收購 Helzberg Diamonds 與 R.C. Willey",
+    quoteEn: "A low-cost operator in a huge, essential market with a superb manager is an unstoppable combination.",
+    quoteZh: "在龐大且不可或缺的市場中，擁有最低成本優勢與卓越管理者的企業，是勢不可擋的組合。",
+    tags: ["GEICO", "保險浮存金", "低成本護城河", "併購"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/1995.html"
+  },
+  {
+    year: 1996,
+    label: "1996",
+    author: "Warren E. Buffett",
+    era: "1987–1996 護城河與超級消費股",
+    brk: 6.2, sp500: 23.0, cpi: 2.9, fedRate: 5.3, usGdp: 3.8,
+    crisis: false,
+    title: "『能力圈（Circle of Competence）』、發行B股與警告波克夏股價偏高",
+    macroTitle: "葛林斯潘警告『非理性繁榮（Irrational Exuberance）』、美股續漲23%",
+    macro: "1996年美國經濟繁榮、科技資本支出大增，聯準會主席葛林斯潘於12月發表著名的『非理性繁榮』演說，但市場毫不在意，牛市持續狂奔。",
+    highlights: [
+      "正式提出『能力圈（Circle of Competence）』概念：能力圈的大小並不重要，真正攸關生死的是清楚知道它的邊界在哪裡。",
+      "罕見地在信中公開提醒投資人『波克夏股價目前並不便宜』，同時為反制高收費信託基金分割炒作，發行1/30股權的波克夏 B 股（BRK.B）。",
+      "收購國際航空培訓龍頭 FlightSafety，並強調『如果不能抱著一檔股票十年，就連十分鐘都不要擁有它』。"
+    ],
+    keyDeals: "發行波克夏 B 股（Class B）；15億美元收購 FlightSafety International；迪士尼併購 Capital Cities/ABC",
+    quoteEn: "If you aren't willing to own a stock for ten years, don't even think about owning it for ten minutes.",
+    quoteZh: "如果你不願意持有一檔股票十年，那就連十分鐘都不要想著擁有它。",
+    tags: ["能力圈", "B股發行", "長期持有", "估值誠信"],
+    officialUrl: "https://www.berkshirehathaway.com/letters/1996.html"
+  }
+];
