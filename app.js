@@ -1,4 +1,4 @@
-/* Berkshire Intelligence (1977–2026) — Institutional Research Workbench + Auto Traditional Chinese Translation */
+/* 巴菲特的股東信（1977–2026）— 互動投資研究與繁體中文全文庫 */
 (() => {
   const LETTERS = [
     ...(window.BUFFETT_LETTERS_PART1 || []),
@@ -441,7 +441,7 @@
     return `
       <div class="tl-row" onclick="window.location.hash='#/year/${d.year}'">
         <div class="num" style="font-weight:800;color:var(--ink)">${d.year}${d.crisis ? " ⚡" : ""}</div>
-        <div class="tr-num" style="font-weight:700;color:${d.brk >= 0 ? "var(--win)" : d.brk < 0 ? "var(--loss)" : "var(--ink-3)"}">${fmtPct(d.brk)}</div>
+        <div class="tr-num" style="font-weight:700;color:${d.brk !== null && d.brk >= 0 ? "var(--win)" : d.brk !== null && d.brk < 0 ? "var(--loss)" : "var(--ink-3)"}">${fmtPct(d.brk)}</div>
         <div class="tr-num" style="color:var(--ink-3)">${fmtPct(d.sp500)}</div>
         <div class="div-bar-wrap">${barHtml}</div>
         <div class="tr-num" style="font-size:12px;color:var(--ink-3)">${d.cpi.toFixed(1)}% / ${d.fedRate.toFixed(1)}%</div>
@@ -470,9 +470,9 @@
         (d) => `
       <tr onclick="window.location.hash='#/year/${d.year}'">
         <td class="num"><strong>${d.year}</strong>${d.crisis ? " ⚡" : ""}</td>
-        <td class="tr-num" style="font-weight:700;color:${d.brk >= 0 ? "var(--win)" : d.brk < 0 ? "var(--loss)" : "var(--ink-3)"}">${fmtPct(d.brk)}</td>
+        <td class="tr-num" style="font-weight:700;color:${d.brk !== null && d.brk >= 0 ? "var(--win)" : d.brk !== null && d.brk < 0 ? "var(--loss)" : "var(--ink-3)"}">${fmtPct(d.brk)}</td>
         <td class="tr-num">${fmtPct(d.sp500)}</td>
-        <td class="tr-num" style="font-weight:700;color:${d.alpha >= 0 ? "var(--gold)" : d.alpha < 0 ? "var(--loss)" : "var(--ink-3)"}">${fmtPct(d.alpha)}</td>
+        <td class="tr-num" style="font-weight:700;color:${d.alpha !== null && d.alpha >= 0 ? "var(--gold)" : d.alpha !== null && d.alpha < 0 ? "var(--loss)" : "var(--ink-3)"}">${fmtPct(d.alpha)}</td>
         <td class="tr-num">${fmtMoney(d.cumBrk)}</td>
         <td class="tr-num">${d.cpi.toFixed(1)}%</td>
         <td class="tr-num">${d.fedRate.toFixed(1)}%</td>
@@ -517,9 +517,9 @@
       </div>
 
       <div class="metrics-bar">
-        <div class="m-cell"><div class="m-cell-label">波克夏報酬</div><div class="m-cell-val num ${d.brk >= 0 ? "win" : d.brk < 0 ? "loss" : ""}">${fmtPct(d.brk)}</div></div>
+        <div class="m-cell"><div class="m-cell-label">波克夏報酬</div><div class="m-cell-val num ${d.brk !== null && d.brk >= 0 ? "win" : d.brk !== null && d.brk < 0 ? "loss" : ""}">${fmtPct(d.brk)}</div></div>
         <div class="m-cell"><div class="m-cell-label">S&amp;P 500 含息</div><div class="m-cell-val num">${fmtPct(d.sp500)}</div></div>
-        <div class="m-cell"><div class="m-cell-label">超額報酬 Alpha</div><div class="m-cell-val num ${d.alpha >= 0 ? "gold" : d.alpha < 0 ? "loss" : ""}">${fmtPct(d.alpha)}</div></div>
+        <div class="m-cell"><div class="m-cell-label">超額報酬 Alpha</div><div class="m-cell-val num ${d.alpha !== null && d.alpha >= 0 ? "gold" : d.alpha !== null && d.alpha < 0 ? "loss" : ""}">${fmtPct(d.alpha)}</div></div>
         <div class="m-cell"><div class="m-cell-label">美國 CPI 通膨</div><div class="m-cell-val num">${d.cpi.toFixed(1)}%</div></div>
         <div class="m-cell"><div class="m-cell-label">聯邦基金利率</div><div class="m-cell-val num">${d.fedRate.toFixed(1)}%</div></div>
         <div class="m-cell"><div class="m-cell-label">美國實質 GDP</div><div class="m-cell-val num">${fmtPct(d.usGdp)}</div></div>
@@ -946,7 +946,7 @@
     const blob = new Blob(["\uFEFF" + lines.join("\n")], { type: "text/csv;charset=utf-8;" });
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
-    a.download = "berkshire-intelligence-1977-2026.csv";
+    a.download = "buffett-letters-1977-2026.csv";
     a.click();
   }
 
@@ -1041,7 +1041,7 @@
         });
         if (res.status === 404 || res.status === 405) {
           const gUrl = `https://translate.google.com/translate?sl=en&tl=zh-TW&hl=zh-TW&u=${encodeURIComponent(targetUrl)}`;
-          status.textContent = "🌐 靜態網頁模式（GitHub Pages）";
+          status.textContent = "🌐 靜態網頁模式";
           body.innerHTML = `<div style="color:var(--ink-2);">目前為純靜態託管環境（全 50 年波克夏股東信已 100% 離線內嵌繁體中文全文，請直接點擊各年份閱讀）。若要即時翻譯外部網址，請點此：<br/><br/><a class="btn btn-win" href="${gUrl}" target="_blank" rel="noopener">🌐 使用 Google 翻譯開啟繁體中文版 ↗</a></div>`;
           return;
         }
@@ -1095,7 +1095,7 @@
           body: JSON.stringify({ filename: file.name, contentBase64: b64 })
         });
         if (res.status === 404 || res.status === 405) {
-          status.textContent = "🌐 靜態網頁模式（GitHub Pages）";
+          status.textContent = "🌐 靜態網頁模式";
           body.innerHTML = `<div style="color:var(--ink-2);">本機檔案即時解析翻譯需搭配 <span class="code-chip">python3 server.py</span> 本機執行；全 50 年波克夏股東信已 100% 離線內嵌於本網站，無需上傳即可直接閱讀繁體中文全文。</div>`;
           return;
         }
@@ -1120,7 +1120,7 @@
     return `
       <footer class="site-footer">
         <div>資料來源：Berkshire Hathaway 官方年報與股東信（berkshirehathaway.com）、BLS、FRED、BEA。</div>
-        <div>Berkshire Intelligence（1977–2026）· 支援原文自動繁體中文翻譯 · <strong style="color:var(--gold);">keyhand 協作</strong></div>
+        <div>巴菲特的股東信（1977–2026）· 支援原文自動繁體中文翻譯 · <a href="mailto:keyhandchen@gmail.com" style="color:var(--gold);font-weight:700;" title="聯絡 keyhand：keyhandchen@gmail.com">keyhand 協作</a></div>
       </footer>`;
   }
 
