@@ -1120,7 +1120,7 @@
     return `
       <footer class="site-footer">
         <div>資料來源：Berkshire Hathaway 官方年報與股東信（berkshirehathaway.com）、BLS、FRED、BEA。</div>
-        <div>巴菲特的股東信（1977–2026）· 支援原文自動繁體中文翻譯 · <a href="mailto:keyhandchen@gmail.com" style="color:var(--gold);font-weight:700;" title="聯絡 keyhand：keyhandchen@gmail.com">keyhand 協作</a></div>
+        <div>巴菲特的股東信（1977–2026）· 支援原文自動繁體中文翻譯 · <a href="mailto:keyhandchen@gmail.com" style="color:var(--gold);font-weight:700;" title="聯絡 keyhand：keyhandchen@gmail.com">keyhand 協作</a> · <a href="https://www.threads.com/@keyhand" target="_blank" rel="noopener" style="color:var(--ink);font-weight:700;" title="前往 keyhand 的 Threads">Threads @keyhand ↗</a></div>
       </footer>`;
   }
 
